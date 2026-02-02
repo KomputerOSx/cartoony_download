@@ -1,0 +1,17 @@
+{
+  "name": "cartoony-download",
+  "version": "1.0.0",
+  "description": "Script to download episodes from cartoony.net",
+  "main": "download-episode.js",
+  "scripts": {
+    "start": "node download-all-episodes.js",
+    "single": "node download-episode.js",
+    "all": "node download-all-episodes.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "^24.15.0"
+  }
+}

@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Downloads
+downloads/
+
+# Progress tracking
+download-progress.json
+
+# System files
+.DS_Store
